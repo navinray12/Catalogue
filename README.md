@@ -82,8 +82,8 @@ npm start         # Runs on http://localhost:3000
 
 - URL: `http://localhost:3000/admin/login`
 - Default credentials (set in `.env`):
-  - Username: `admin`
-  - Password: `shagun@admin123`
+  - Username: ``
+  - Password: ``
 
 ### Admin Features:
 - 📊 Dashboard with live KPIs
